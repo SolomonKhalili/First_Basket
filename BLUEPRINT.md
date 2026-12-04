@@ -116,6 +116,9 @@ session: §11 step 0. Full details of every change are in §10, newest first.)*
 request and merge it yourself straight away; don't ask for approval or send the owner a merge link. Website: the
 page republishes within ~2 min of a merge (`page-on-push.yml`); the Mac follows `main` by itself.
 
+- **12/04 (cloud):** cold streak checked (bad luck, not a bug); DraftKings blend and three new inputs tested — none
+  better in both test periods.
+
 **Talking to the owner:** plain words, short answers, one clear next step. Not technical; got lost in git/branch
 talk on 11/19 — keep git out of the conversation (hard rule 8) and just say what was saved. Owner wants
 `README.md` / this file kept up to date without being asked.
@@ -672,6 +675,19 @@ NBA/
 ---
 
 ## 10. Change log (newest first)
+
+### 2026-12-04 — "we've barely been hitting": checked, and three new model ideas tested (none adopted)
+
+- **Recent results** (live picks, cloud data through 12/03): since 11/22 our #1 pick hit 9 of 84 (10.7%) where the
+  model's own chances expected ~14.1 (a run that bad: ~8% chance by luck); Oct–11/21 52 of 241 where ~39.1 were
+  expected (lucky); whole season 61 of 325 (18.8%) vs ~53 expected. Nothing broke.
+- **Against the books** (first field goal, DraftKings closing price via ESPN, 324 games of 2026-27): our #1 16.4% vs
+  DraftKings' favourite 14.8%; log-loss 2.2554 vs 2.2616. Blending DraftKings into our chances (tuned on 93 games of
+  2025-26: model x0.9 + DK x0.4 in log space; or 30/50/70% linear) did not beat the model alone this season on #1 hits
+  (15.4–16.0%), log-loss at best 2.2534 — not adopted.
+- **New inputs tested** (`experiments/new_ideas_test.py`, live settings, 325 / 734 test games): "one-guy" teams,
+  last-10 opening share, share of tonight's five starters' shots — each helped one period only (best this season:
+  shots share 2.24521 vs 2.24579, but Jan–Apr 2.25099 vs 2.25075). Not adopted. Re-test at the All-Star break with more games.
 
 ### 2026-11-22 (2 AM, cloud session) — late games filed the same night; home team on the left; tests can't reach the real database
 
