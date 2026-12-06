@@ -1,0 +1,73 @@
+{
+  "type": "two_stage",
+  "labels": "first_field_goal",
+  "team_labels": "first_field_goal",
+  "early_m": 25,
+  "features": [
+    "is_home",
+    "fb_rate_shrunk",
+    "L10_fb_shrunk",
+    "shot_attempts_per36",
+    "true_shooting",
+    "minutes_per_game",
+    "points_per_game",
+    "team_tipoff_win_pct",
+    "tip_win_prob",
+    "early_shot_shrunk",
+    "opp_pos_share",
+    "vs_opp_rate",
+    "three_rate"
+  ],
+  "player_features": [
+    "fb_rate_shrunk",
+    "L10_fb_shrunk",
+    "shot_attempts_per36",
+    "true_shooting",
+    "minutes_per_game",
+    "points_per_game",
+    "early_shot_shrunk",
+    "opp_pos_share",
+    "vs_opp_rate"
+  ],
+  "feature_version": 2,
+  "team": {
+    "a": 0.10430303362179291,
+    "b": 0.3831690306794505
+  },
+  "w": [
+    0.05810392287934752,
+    -0.005498069248269998,
+    -0.15115485476592064,
+    0.03738817987255395,
+    -0.15736339777173922,
+    0.3664476118638075,
+    0.17464437638429223,
+    -0.05966622027375102,
+    -0.046421657370467405
+  ],
+  "mu": [
+    0.0843080983989131,
+    0.09375341592775643,
+    15.498104168745275,
+    0.5819794491884307,
+    27.713424805339837,
+    2.6389176506005545,
+    0.2020565057721906,
+    0.35343856963461434,
+    0.1026188200850332
+  ],
+  "sd": [
+    0.039942765353730494,
+    0.04907724086488432,
+    4.349383054784234,
+    0.047010566966329444,
+    6.504555761224507,
+    0.46457704215232093,
+    0.04633865106750567,
+    0.080478173755797,
+    0.04778880312908518
+  ],
+  "l2": 0.001,
+  "train_games": 1558,
+  "trained_through": "20261204"
+}
